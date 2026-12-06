@@ -24,7 +24,7 @@ const HEADER = `
 </header>
 <div class="scrim" aria-hidden="true"></div>
 <aside class="drawer" id="menu" aria-label="Menú principal">
- <div class="drawer-head"><a class="brand" href="index.html" aria-label="ZamJam – Inicio"><img class="brand-logo" src="img/LogoZamJamNegativo.png" alt="ZamJam"></a><button class="drawer-close" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+ <div class="drawer-head"><a class="brand" href="index.html">ZamJam</a><button class="drawer-close" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
  <nav aria-label="Principal">${enlaces}</nav>
  <div class="drawer-foot"><p>Próxima jam:<br><b>Del 29 al 31 de enero en synergias</b></p><a class="btn alt" href="inscripciones.html#entradas">Apúntate</a></div>
 </aside>`;
@@ -33,13 +33,11 @@ const FOOTER = `
 <footer><div class="wrap">
  <div class="foot">
   <div>
-   <a class="brand" href="index.html">ZamJam</a><p>Sede oficial de la GGJ</p>
    <img class="foot-logo" src="img/Logo2027.png" alt="Logo de la ZamJam">
   </div>
   <nav aria-label="Mapa del sitio"><b>Explora</b>${enlaces}</nav>
   <nav aria-label="Información legal"><b>Legal</b><a href="legal.html#aviso-legal">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#cookies">Cookies</a><a href="#" data-mail>Contacto</a></nav>
  </div>
- <p class="foot-bottom">© 2026 ZamJam. Organizan Zamjam, synergias y el JAP.</p>
 </div></footer>
 <a class="totop" href="#top" aria-label="Volver arriba"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>`;
 
