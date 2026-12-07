@@ -1,4 +1,3 @@
-
 (() => {
 'use strict';
 
@@ -31,6 +30,12 @@ const HEADER = `
 
 const FOOTER = `
 <footer><div class="wrap">
+ <div class="foot-sponsors">
+  <h2>Patrocinadores y colaboradores</h2>
+  <p>Gracias a los patrocinadores y colaboradores que hacen posible este evento:</p>
+  <div class="logos three"><div class="ph"><img src="img/patrocinadores/AytoZamoa_Logo-VERT-color.jpg" alt="Escudo del Ayuntamiento de Zamora" loading="lazy"></div><div class="ph"><img src="img/patrocinadores/Logo_Juventud_cartel.png" alt="Logotipo de la Concejalía de Juventud de Zamora" loading="lazy"></div><div class="ph"><img src="img/patrocinadores/cajarural.png" alt="Logotipo de Joven In y Caja Rural de Zamora" loading="lazy"></div></div>
+  <a class="go" href="#" data-mail>¿Quieres patrocinar la ZamJam? ¡Escríbenos!</a>
+ </div>
  <div class="foot">
   <div>
    <img class="foot-logo" src="img/Logo2027.png" alt="Logo de la ZamJam">
