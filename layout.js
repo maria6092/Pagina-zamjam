@@ -30,15 +30,20 @@ const HEADER = `
 
 const FOOTER = `
 <footer><div class="wrap">
- <div class="foot-sponsors">
-  <h2>Patrocinadores y colaboradores</h2>
-  <p>Gracias a los patrocinadores y colaboradores que hacen posible este evento:</p>
-  <div class="logos three"><div class="ph"><img src="img/patrocinadores/AytoZamoa_Logo-VERT-color.jpg" alt="Escudo del Ayuntamiento de Zamora" loading="lazy"></div><div class="ph"><img src="img/patrocinadores/Logo_Juventud_cartel.png" alt="Logotipo de la Concejalía de Juventud de Zamora" loading="lazy"></div><div class="ph"><img src="img/patrocinadores/cajarural.png" alt="Logotipo de Joven In y Caja Rural de Zamora" loading="lazy"></div></div>
-  <a class="go" href="#" data-mail>¿Quieres patrocinar la ZamJam? ¡Escríbenos!</a>
- </div>
  <div class="foot">
   <div>
    <img class="foot-logo" src="img/Logo2027.png" alt="Logo de la ZamJam">
+   <div class="foot-logos" aria-label="Co-organizadores, patrocinadores y colaboradores">
+    <p>Co-organizan, patrocinan y colaboran</p>
+    <div>
+     <span class="ph" style="background:#55D2FF"><img src="img/patrocinadores/jap.jpg" alt="Logotipo de El JAP, Videogames &amp; Animation Hub" loading="lazy"></span>
+     <span class="ph"><img src="img/patrocinadores/synergias.png" alt="Logotipo de Synergias, marketing y eventos" loading="lazy"></span>
+     <span class="ph"><img src="img/patrocinadores/AytoZamoa_Logo-VERT-color.jpg" alt="Escudo del Ayuntamiento de Zamora" loading="lazy"></span>
+     <span class="ph"><img src="img/patrocinadores/Logo_Juventud_cartel.png" alt="Logotipo de la Concejalía de Juventud de Zamora" loading="lazy"></span>
+     <span class="ph"><img src="img/patrocinadores/cajarural.png" alt="Logotipo de Joven In y Caja Rural de Zamora" loading="lazy"></span>
+    </div>
+    <a class="go" href="#" data-mail>¿Quieres patrocinar la ZamJam? ¡Escríbenos!</a>
+   </div>
   </div>
   <nav aria-label="Mapa del sitio"><b>Explora</b>${enlaces}</nav>
   <nav aria-label="Información legal"><b>Legal</b><a href="legal.html#aviso-legal">Aviso legal</a><a href="legal.html#privacidad">Privacidad</a><a href="legal.html#cookies">Cookies</a><a href="#" data-mail>Contacto</a></nav>
