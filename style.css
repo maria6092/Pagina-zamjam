@@ -468,3 +468,21 @@ footer{background:linear-gradient(180deg,rgba(29,10,43,.88),rgba(29,10,43,.97)),
 #toast.show{opacity:1;translate:-50% 0}
 .hero-deco{position:absolute;z-index:-1;right:4%;top:24px;width:clamp(70px,12vw,150px);height:auto;pointer-events:none;transform:rotate(-8deg)}
 @media(max-width:860px){.hero-deco{width:64px;right:12px;top:14px;opacity:.9}}
+/* ---------- Portada 3.ª edición ---------- */
+.edition-tag{display:inline-block;margin-bottom:14px;padding:6px 16px;border-radius:999px;background:var(--crema);color:var(--zarza);font:700 1.1rem var(--disp)}
+.hero-date{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:18px}
+.hero-date span{padding:6px 14px;border:2px solid #E6D3F0;border-radius:12px;font-weight:700;color:#fff}
+.poster{justify-self:center;width:min(100%,420px);transform:rotate(2deg);animation:drop .7s cubic-bezier(.2,.9,.3,1.2) both}
+.poster .ph{aspect-ratio:3/4;min-height:0;border:3px solid var(--lila);border-radius:24px;box-shadow:8px 8px 0 var(--ciruela);font-size:1.1rem}
+.poster .ph img{object-fit:cover}
+.video-sec .wrap>h2{margin-bottom:22px}
+.video-sec .ph.vid{width:100%;border-radius:24px;box-shadow:8px 8px 0 var(--ciruela)}
+.video-sec .soft{margin-top:14px;text-align:center}
+@media(max-width:860px){.poster{width:min(100%,360px)}}
+.hero .lead{margin:22px 0 18px}
+.hero-list{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:10px;color:#E6D3F0;font-size:1.05rem}
+.hero-list li{position:relative;padding-left:30px}
+.hero-list li::before{content:'🎮';position:absolute;left:0;top:0;font-size:1rem}
+.hero-list b{color:#fff}
+.hero-more{margin:20px 0 0;color:#E6D3F0;font-size:.95rem}
+.hero-more a{color:var(--crema);font-weight:700}
