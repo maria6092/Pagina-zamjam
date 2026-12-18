@@ -4,7 +4,7 @@
 const NAV = [
   ['index.html', 'Inicio'],
   ['quienes-somos.html', 'Quiénes somos'],
-  ['inscripciones.html', 'Inscripciones'],
+  ['proximamente.html', 'Inscripciones'],
   ['galeria.html', 'Galería de fotos'],
   ['premios.html', 'Premios y categorías']
 ];
@@ -25,7 +25,7 @@ const HEADER = `
 <aside class="drawer" id="menu" aria-label="Menú principal">
  <div class="drawer-head"><a class="brand" href="index.html">ZamJam</a><button class="drawer-close" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
  <nav aria-label="Principal">${enlaces}</nav>
- <div class="drawer-foot"><p>Próxima jam:<br><b>Del 29 al 31 de enero en synergias</b></p><a class="btn alt" href="inscripciones.html#entradas">Apúntate</a></div>
+ <div class="drawer-foot"><p>Próxima jam:<br><b>Del 29 al 31 de enero en synergias</b></p><a class="btn alt" href="proximamente.html#entradas">Apúntate</a></div>
 </aside>`;
 
 const FOOTER = `
