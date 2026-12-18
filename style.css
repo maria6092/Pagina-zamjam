@@ -526,3 +526,37 @@ footer{background:linear-gradient(180deg,rgba(29,10,43,.88),rgba(29,10,43,.97)),
 /* Fechas (Viernes 29...): solo letras claras con reborde morado oscuro, sin franja */
 .sched-day{background:none;padding:16px 18px 0;color:#F7EEFB;font:700 1.5rem var(--disp);-webkit-text-stroke:6px var(--zarza);paint-order:stroke fill;text-shadow:2px 2px 0 var(--zarza)}
 .sched-card ul{padding-top:10px}
+
+/* ---------- Cartel "Próximamente" de la portada ---------- */
+.poster-soon{
+  position:relative;isolation:isolate;overflow:hidden;
+  aspect-ratio:4/5;width:100%;max-width:340px;margin-inline:auto;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:.6rem;padding:1.4rem;text-align:center;color:#fff;
+  border:3px solid var(--lila);border-radius:24px;
+  box-shadow:8px 8px 0 var(--ciruela);
+  background:
+    linear-gradient(160deg,rgba(107,53,135,.78),rgba(49,25,66,.88) 60%,rgba(29,10,43,.94)),
+    url(img/trama-mandos-clara.webp) center/cover no-repeat,
+    var(--zarza);
+}
+
+.ps-edition{
+  font:700 .85rem/1 var(--disp);letter-spacing:.06em;
+  padding:.45rem .9rem;border-radius:999px;
+  background:var(--leche);color:var(--zarza);
+}
+.ps-star{font-size:1.9rem;line-height:1;color:var(--lila);animation:ps-spin 6s linear infinite}
+.ps-title{
+  font:700 clamp(1.5rem,3.6vw,2.1rem)/1.05 var(--disp);
+  background:linear-gradient(90deg,#fff,var(--lila));
+  -webkit-background-clip:text;background-clip:text;
+  -webkit-text-fill-color:transparent;color:transparent;
+}
+.ps-sub{font:700 .9rem/1.4 var(--body);color:var(--leche)}
+.ps-dots{display:flex;gap:.4rem;margin-top:.2rem}
+.ps-dots i{width:.55rem;height:.55rem;border-radius:50%;background:var(--leche);animation:ps-bounce 1.2s ease-in-out infinite}
+.ps-dots i:nth-child(2){animation-delay:.15s}
+.ps-dots i:nth-child(3){animation-delay:.3s}
+@keyframes ps-spin{to{transform:rotate(360deg)}}
+@keyframes ps-bounce{0%,80%,100%{transform:translateY(0);opacity:.5}40%{transform:translateY(-.4rem);opacity:1}}
